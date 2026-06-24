@@ -1,0 +1,6 @@
+{
+  "name": "Dental Clinic Portal",
+  "description": "A complete modern web application for a dentist clinic. Features patient booking, treatment history, a clinic dashboard, and a Gemini dental concierge, backed by Express and a Supabase database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
